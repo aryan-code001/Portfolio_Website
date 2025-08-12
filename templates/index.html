@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Developer Portfolio</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" >
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h1 class="logo">Aryan Agarwal</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h2>Hi, I'm Aryan Agarwal</h2>
+        <p>Python Developer | Data Enthusiast | Problem Solver</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate Python developer with experience in backend development,
+            automation, and data analysis. I love solving complex problems and creating
+            efficient, scalable solutions.
+        </p>
+        <ul>
+            <li>Backend Development (Flask, Django)</li>
+            <li>Data Analysis & Visualization</li>
+            <li>Automation & Scripting</li>
+            <li>API Development</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Flask Blog App</h3>
+                <p>A blog web application built with Flask and SQLite.</p>
+            </div>
+            <div class="project-card">
+                <h3>Data Dashboard</h3>
+                <p>Interactive dashboard for data visualization using Python and Plotly.</p>
+            </div>
+            <div class="project-card">
+                <h3>Automation Scripts</h3>
+                <p>Collection of Python scripts for automating daily tasks.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form action="{{ url_for('home') }}" method="post">
+            <input name = "name" type="text" placeholder="Your Name" required>
+            <input name = 'email' type="email" placeholder="Your Email" required>
+            <textarea name = 'message' placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Aryan Agarwal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
